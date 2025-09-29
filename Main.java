@@ -12,7 +12,7 @@ public class Main {
         p.draw(image);
 
         //Random position
-        Line line = new Line(image.getWidth(), image.getHeight());
+        Line line = Line.random(Point.random(image.getWidth(), image.getHeight()), Point.random(image.getWidth(), image.getHeight()));        
         //Fix position
         // Line line = new Line(new Point(600, 260), new Point(300,700));
         line.draw(image);
